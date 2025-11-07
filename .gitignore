@@ -41,3 +41,7 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase service account keys (NEVER commit these!)
+**/serviceAccountKey.json
+scripts/serviceAccountKey.json
